@@ -1,38 +1,29 @@
-# Hi, I’m Oluwatimilehin Folagbade
+# Oluwatimilehin Folagbade
 
-Senior Product Manager focused on AI-enabled products, data platforms, workflow automation, fintech, and regulated digital services.
+**Senior Product Manager · Applied AI & LLM products · Founder, ExamCompanion**
 
-I work across product strategy, discovery, delivery, analytics, platform design, and live-service improvement. My background includes government digital services, fintech, SaaS, logistics, and startup environments.
+I build AI products and lead digital services. My work covers product discovery, hands-on implementation, evaluation and live delivery across education, UK government and regulated fintech.
 
-## Focus Areas
+## Selected work
 
-- AI-enabled products and workflow automation
-- Financial data, analytics, and decision-support systems
-- Regulated digital services and platform products
-- Eligibility logic, rules-based workflows, and exception handling
-- Product analytics, KPI frameworks, and service optimisation
+### ExamCompanion — AI revision and exam practice
 
-## Tools & Platforms
+I founded ExamCompanion to help learners turn study material into curriculum-aligned quizzes, flashcards and exam practice. I lead the product roadmap and work hands-on on how we ground generated questions in curriculum material, check quality and decide which outputs need human review.
 
-**Product:** Jira, Confluence, Azure DevOps, Agile, Scrum, UAT  
-**Data:** SQL, Power BI, Tableau, Mixpanel, Excel  
-**Design:** Figma, user journeys, service blueprints  
-**Platforms:** Salesforce, REST APIs, CRM and case-management workflows  
-**AI:** Prompt design, workflow automation, human-in-the-loop systems, AI governance
+[Try ExamCompanion](https://www.examcompanion.com/)
 
-## Selected Work
+### SimplyChatbot — AI customer support workflows
 
-- Delivered national-scale digital platforms in a UK Civil Service environment.
-- Owned AI and SaaS logistics platform products supporting 60+ locations.
-- Led fintech platform delivery across onboarding, eligibility, validation, pricing, and auditability.
-- Designed SME credit-scoring and digital savings platforms using behavioural and alternative data.
-- Delivered AI-enabled products across resume generation, workflow automation, and adaptive learning.
+I work on retrieval and agent workflows for a customer-support product. One design choice was to separate answering a question from taking an action: an agent can retrieve information to respond, while workflows that change something need a confirmation step and an execution record.
 
-## Current Interests
+### Private Rented Sector Exemptions — UK government digital service
 
-Private markets technology, AI-enabled investment workflows, financial data infrastructure, product analytics, and operational intelligence.
+I led product work on the replacement of a legacy DESNZ service serving landlords, local authorities and the public. The scope included registration, council review, public search, assisted digital support and data migration. The final GDS beta assessment rated the service green across all 14 Service Standard points.
 
-## Contact
+[Read the published GDS beta assessment](https://www.gov.uk/service-standard-reports/register-an-exemption-from-private-rented-sector-energy-standards)
 
-- LinkedIn: [linkedin.com/in/oluwatimilehin-folagbade-20023994](https://linkedin.com/in/oluwatimilehin-folagbade-20023994)
-- Email: [timmgbade@gmail.com](mailto:timmgbade@gmail.com)
+## Technical interests
+
+LLM evaluation and source grounding · Retrieval and agent workflows · Human review and release controls · Product analytics
+
+[LinkedIn](https://www.linkedin.com/in/oluwatimilehin-folagbade-20023994/) · [Email](mailto:timmgbade@gmail.com)
